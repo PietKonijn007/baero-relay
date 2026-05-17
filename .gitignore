@@ -1,0 +1,45 @@
+# ---- Secrets / environment ----
+# Ignore every dotenv file by default...
+.env
+.env.*
+.envrc
+*.env
+secrets/
+*.secret
+*.secrets
+
+# ...but keep the sanitized template that ships with the repo.
+!.env.example
+
+# ---- Python ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+
+# ---- Runtime / logs ----
+logs/
+*.log
+*.err
+*.pid
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

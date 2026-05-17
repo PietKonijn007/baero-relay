@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.baero-relay-mmt</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/YOUR-USERNAME/Code/baero-relay/run.sh</string>
+        <string>.env.mmt</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/YOUR-USERNAME/Code/baero-relay</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>ProcessType</key>
+    <string>Background</string>
+
+    <key>StandardOutPath</key>
+    <string>/Users/YOUR-USERNAME/Code/baero-relay/logs/relay-mmt.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/YOUR-USERNAME/Code/baero-relay/logs/relay-mmt.err</string>
+</dict>
+</plist>
